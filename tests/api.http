@@ -1,0 +1,11 @@
+@endpoint=http://localhost:8003
+
+###
+POST {{endpoint}}/chat HTTP/1.1
+Content-Type: application/json
+
+{
+    "message": "What is Google Cloud Run",
+    "session_id": "1234-456-7794-12135-1233",
+    "history": []
+}
